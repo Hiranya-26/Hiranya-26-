@@ -21,7 +21,6 @@ I am currently preparing for my internship and focusing on building practical, h
 * **Web Development:** HTML, CSS (Foundations)
 * **Databases:** SQL (Queries, Basics)
 * **QA & Testing:** Software testing fundamentals, attention to detail, test case thinking
-* **Tools & Platforms:** Git, GitHub
 
 ---
 
